@@ -91,7 +91,7 @@ Whether you are running on a laptop CPU, an Arm Neoverse cloud VM (AWS Graviton 
 ### Step 1: Clone & Bootstrap the Environment
 
 ```bash
-git clone https://github.com/<your-username>/2027-ai-engineering-playbook.git
+git clone https://github.com/tullurivijay/2027-ai-engineering-playbook.git
 cd 2027-ai-engineering-playbook
 
 # Install uv if you don't have it yet (Linux/macOS)

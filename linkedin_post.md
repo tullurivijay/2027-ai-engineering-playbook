@@ -28,6 +28,6 @@ Full 6,000-word article + GitHub repo (setup, prerequisites & reading list) in t
 Here are the full resources (no fluff, everything reproducible):
 
 📖 **Full 6,000-word Playbook (LinkedIn Article):** [Insert LinkedIn Article URL]  
-💻 **GitHub Repo (Setup, Prerequisites, 15-Concept Architecture & Reading List):** [Insert GitHub Repo URL]
+💻 **GitHub Repo (Setup, Prerequisites, 15-Concept Architecture & Reading List):** https://github.com/tullurivijay/2027-ai-engineering-playbook
 
 If you're transitioning into AI or scaling systems in production right now, drop your target role below—happy to share specific papers or benchmarking pointers.
