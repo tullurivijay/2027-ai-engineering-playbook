@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Model Weights & Large Artifacts
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+checkpoints/
+models/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
